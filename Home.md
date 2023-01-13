@@ -38,11 +38,13 @@
   + JDK 설치 폴더에 docs 폴더 복사 (C:\Program Files\Java\jdk-17.0.5)
   + API 설치 확인
     + 경로 : C:\Program Files\Java\jdk-17.0.5\docs\api 폴더 내 index.html 클릭
- 
-+ 이클립스 설치하기
+
+
+# Eclipse 설치 및 설정
+
++ Eclipse 설치 하기
+
   + 설치 URL : https://www.eclipse.org/downloads/packages/release/2022-12/r/eclipse-ide-enterprise-java-and-web-developers
-  
   + 압축 파일 압축 풀기
   + 이클립스 폴더 JDK 설치 폴더로 이동  (개인 취향..)
-
 
